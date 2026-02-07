@@ -40,7 +40,7 @@ G5r:NewButton(string.reverse("trac ruoy ni tiS )edom taoFl ecric KFA"), string.r
         end
     end)
 end)
-
+--// Dont Chage nothing plz, ty for using my script :3
 G5r:NewButton(string.reverse("pool KFA pots :pmooL KFA etanimreT"), string.reverse("pool KFA pots"), function()
     C7x = false
 end)
